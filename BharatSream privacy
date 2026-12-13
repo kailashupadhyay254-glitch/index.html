@@ -1,0 +1,114 @@
+
+
+🇮🇳 BharatStream (भारत स्ट्रीम)
+Both (EN + हि) English हिन्दी
+
+OFFICIAL PRIVACY POLICY & LEGAL PORTAL
+गोपनीयता नीति • Privacy Policy
+App BharatStream (भारत स्ट्रीम)  •  Package com.aistudio.bharatstream.cdqgoc
+Developer: Kailash Upadhyay (कैलाश उपाध्याय)  •  Effective Date: 2 Nov 2026  •  Updated: 13 Dec 2026
+
+🇮🇳 Indian Data Sovereignty & Store Compliance: BharatStream complies with India's Digital Personal Data Protection (DPDP) Act 2023, Information Technology (Intermediary Guidelines) Rules 2021, Google Play Developer Policies, and Indus App Store guidelines. We never sell your personal data to third parties.
+🇮🇳 भारतीय डेटा संप्रभुता: BharatStream भारत सरकार के DPDP Act 2023, Google Play Store और Indus App Store की सभी नीतियों का पूर्ण पालन करता है। हम कभी भी आपका व्यक्तिगत डेटा किसी को नहीं बेचते।
+Quick Navigation / त्वरित नेविगेशन
+1. Data Collected 2. Hidden From Other Users 3. Permissions 4. Ads & AI 5. Third-Party SDKs 6. Security 7. Children's Privacy 8. Data Deletion 9. Terms & Guidelines 10. Contact / Grievance
+1. Introduction / परिचय
+
+BharatStream ("we", "our", or "the App"), developed and published by Kailash Upadhyay, respects your privacy. This Privacy Policy explains how we collect, use, store, and protect your information when you use our Indian short-video, reels, vlogs, and creator community mobile application.
+
+BharatStream (भारत स्ट्रीम), जिसे कैलाश उपाध्याय द्वारा विकसित किया गया है, आपकी निजता का पूरा सम्मान करता है। जब आप हमारे शॉर्ट वीडियो, रील्स, व्लॉग और सोशल क्रिएटर ऐप का उपयोग करते हैं, तो हम आपकी जानकारी को किस प्रकार एकत्र और सुरक्षित रखते हैं, यह नीति उसी का स्पष्ट विवरण देती है।
+2. Information We Collect (Google Sign-In Only) / एकत्र की जाने वाली जानकारी
+
+Google Sign-In Account Information: BharatStream uses official one-tap Google Sign-In (via Android Credential Manager and Firebase Authentication) as its sole authentication method. We do not require or use mobile SMS OTP login. Through Google Sign-In, we receive your Google Account name, email address, unique Firebase User ID (UID), and profile picture URL.
+Public Profile Details: Display name, creator handle (@handle), optional bio, and avatar photo you choose to display on your creator profile.
+User-Generated Content (UGC): Short videos, reels, audio/music selections, captions, comments, likes, and reports you voluntarily publish or interact with.
+Optional Creator Verification & Payout Details: Verification or UPI details submitted voluntarily only if you apply for creator verification or eligible creator payouts.
+Technical & Diagnostic Data: Device model, Android OS version, app version, crash logs, and network status used strictly to maintain stability and prevent abuse.
+
+Google लॉगिन (एकमात्र साइन-इन माध्यम): BharatStream में केवल सुरक्षित Google Sign-In (Android Credential Manager एवं Firebase Authentication) द्वारा लॉगिन होता है—ऐप में मोबाइल OTP लॉगिन का उपयोग नहीं किया जाता। Google साइन-इन के माध्यम से आपका नाम, Google ईमेल, यूज़र आईडी (UID) और प्रोफाइल फोटो प्राप्त होती है।
+सार्वजनिक प्रोफ़ाइल विवरण: आपका डिस्प्ले नाम, क्रिएटर हैंडल (@handle), बायो और अवतार फोटो जो आप अपनी प्रोफ़ाइल पर दिखाते हैं।
+उपयोगकर्ता सामग्री (User Content): आपके द्वारा बनाए या अपलोड किए गए रील्स, वीडियो, चुने गए गीत/ऑडियो, कैप्शन, टिप्पणियां और लाइक्स।
+वैकल्पिक क्रिएटर वेरिफिकेशन व पेआउट विवरण: केवल तब लिया जाता है जब आप स्वेच्छा से क्रिएटर वेरिफिकेशन या पेआउट के लिए आवेदन करते हैं।
+तकनीकी डेटा: डिवाइस मॉडल, एंड्रॉइड वर्जन, क्रैश रिपोर्ट्स और नेटवर्क स्थिति ताकि ऐप सुरक्षित और सुचारू चले।
+3. Information Strictly Hidden From Other Users / अन्य यूज़र्स से गोपनीय (हाइड) रहने वाली जानकारी
+
+🔒 Private Account Isolation: Every user account is strictly isolated. Other users on BharatStream can never see your private credentials, email, or account controls.
+🔒 पूर्ण गोपनीयता सुरक्षा: प्रत्येक यूज़र का खाता पूरी तरह अलग और सुरक्षित रहता है। दूसरे यूज़र्स को आपकी निजी जानकारी कभी दिखाई नहीं देती।
+
+Strictly Hidden From All Other Users: Your Google Account email address, Firebase User ID (UID), account verification/KYC records, payout/UPI details, blocked users list, content reports you submit, biometric lock state, and device diagnostics remain 100% private and hidden from other users and public profiles.
+What Other Users Can See: Only your chosen public display name, @handle, bio, avatar, follower/following counts, and the public videos, reels, or comments you explicitly post.
+Strict Access Control: Administrative, moderation, and platform configuration controls are strictly restricted behind server-verified authentication and security rules, inaccessible to regular users.
+
+अन्य सभी यूज़र्स से पूरी तरह हाइड (गोपनीय): आपका Google ईमेल पता, यूज़र आईडी (UID), वेरिफिकेशन/KYC विवरण, पेआउट/UPI जानकारी, ब्लॉक किए गए यूज़र्स की सूची, आपके द्वारा की गई रिपोर्ट्स, बायोमेट्रिक लॉक और डिवाइस डेटा अन्य सभी यूज़र्स से 100% हाइड और सुरक्षित रहते हैं।
+पब्लिक प्रोफ़ाइल पर क्या दिखता है: अन्य यूज़र्स को केवल आपका पब्लिक नाम, @handle, बायो, अवतार फोटो और आपके द्वारा सार्वजनिक रूप से पोस्ट किए गए वीडियो/रील्स या टिप्पणियां ही दिखाई देती हैं।
+4. Device Permissions / डिवाइस अनुमतियाँ
+
+We request only the minimum permissions strictly required for core features:
+Camera (CAMERA): Used only when you choose to record reels, videos, or capture a profile photo.
+Microphone & Audio (RECORD_AUDIO, MODIFY_AUDIO_SETTINGS): Used to record voiceovers and mix audio while creating videos.
+Zero-Permission Android Photo Picker: We use Android's privacy-preserving Photo Picker (PickVisualMedia) so the app only accesses the specific photos or videos you manually select—never your entire gallery.
+Biometric Lock (USE_BIOMETRIC, USE_FINGERPRINT): Optional on-device app lock. Biometric data is processed solely by Android OS hardware and never leaves your device or touches our servers.
+Internet & Network (INTERNET, ACCESS_NETWORK_STATE): Required to stream reels, upload media, and sync your profile.
+Notifications & Vibration (POST_NOTIFICATIONS, VIBRATE): Used for activity alerts (likes, comments, creator updates) and haptic feedback.
+Advertising ID (AD_ID): Used by Google AdMob to display compliant advertisements. You can reset or opt out of personalized ads anytime in your Android device settings.
+
+कैमरा (CAMERA): केवल रील्स/वीडियो रिकॉर्ड करने और प्रोफाइल फोटो लेने के लिए।
+माइक्रोफ़ोन व ऑडियो (RECORD_AUDIO, MODIFY_AUDIO_SETTINGS): वीडियो रिकॉर्डिंग में आपकी आवाज़ और साउंड मिक्स करने के लिए।
+Android Photo Picker: हम पूरी गैलरी की अनुमति नहीं मांगते; केवल आपके द्वारा चुनी गई फोटो/वीडियो तक ही सीमित एक्सेस रहता है।
+बायोमेट्रिक लॉक (USE_BIOMETRIC): ऐप लॉक सुरक्षा आपके फोन के अंदर ही रहती है—आपका फिंगरप्रिंट कभी सर्वर पर अपलोड नहीं होता।
+इंटरनेट, सूचनाएं व वाइब्रेशन: वीडियो स्ट्रीमिंग, लाइक/कमेंट नोटिफिकेशन और हैप्टिक फीडबैक के लिए।
+Advertising ID (AD_ID): Google AdMob विज्ञापन दिखाने के लिए। आप फोन की सेटिंग्स से कभी भी इसे रीसेट या बंद कर सकते हैं।
+5. How We Use Information, AI & Advertising / उपयोग, AI और विज्ञापन
+
+To authenticate accounts securely via Google Sign-In, stream videos, and display creator profiles.
+To detect spam, hate speech, and unsafe content using automated safety checks (including Firebase AI Logic / Gemini safety moderation) and user reporting tools.
+To display advertisements via Google AdMob so the platform remains free for creators and viewers.
+No Data Selling: We never sell, rent, or trade your email, account details, or personal media to data brokers.
+
+Google साइन-इन से सुरक्षित लॉगिन देने, रील्स स्ट्रीम करने और क्रिएटर प्रोफाइल चलाने के लिए।
+AI सुरक्षा जांच और रिपोर्टिंग टूल की मदद से स्पैम व अश्लील/नफरत भरी सामग्री रोकने के लिए।
+ऐप को निःशुल्क बनाए रखने हेतु Google AdMob के माध्यम से मानक विज्ञापन दिखाने के लिए।
+डेटा नहीं बेचा जाता: हम आपका ईमेल या कोई भी व्यक्तिगत जानकारी किसी को नहीं बेचते।
+6. Third-Party Services / तीसरे पक्ष की सेवाएँ
+
+BharatStream uses trusted Google & Firebase infrastructure governed by Google's Privacy Policy:
+Firebase & Google Identity Services: Google Sign-In Authentication, Cloud Firestore, Cloud Storage, Cloud Messaging (FCM), App Check, and Firebase AI Logic.
+Google Play Services & Google AdMob: App services, security integrity, and advertising.
+Review Google's Privacy Policy here: https://policies.google.com/privacy
+
+ऐप को सुरक्षित और तेज़ बनाने के लिए हम Google Sign-In, Google Play Services, Firebase (Authentication, Firestore, Storage, FCM, App Check, AI Logic) और Google AdMob का उपयोग करते हैं।
+7. Data Security & Retention / डेटा सुरक्षा
+
+All network communication is encrypted in transit using HTTPS (SSL/TLS), with cleartext traffic disabled in the Android application manifest. We retain account data only as long as your account remains active or as required by Indian law.
+
+आपका सारा डेटा HTTPS (SSL/TLS) एन्क्रिप्शन के साथ सुरक्षित भेजा जाता है और सुरक्षित क्लाउड सर्वर पर रखा जाता है। डेटा केवल तब तक रखा जाता है जब तक आपका खाता सक्रिय रहता है।
+8. Children's Privacy / बच्चों की गोपनीयता
+
+BharatStream is not intended for children under the age of 13 (or the applicable minimum digital consent age). We do not knowingly collect personal information from children. If you believe a minor has provided personal data without parental consent, contact us immediately and we will delete the account and content promptly.
+
+BharatStream 13 वर्ष से कम आयु के बच्चों के लिए नहीं है। यदि किसी नाबालिग का खाता बिना अभिभावक की सहमति के पाया जाता है, तो सूचना मिलते ही उसे तुरंत हटा दिया जाता है।
+9. Account & Data Deletion Rights / खाता व डेटा हटाने का अधिकार
+Google Play & Indus App Store Data Deletion Compliance: Users have full control to permanently delete their account and associated personal data at any time.
+
+In-App Instant Deletion: Open BharatStream → Profile → Settings / Policy Center → Delete Account (खाता हटाएं) and confirm. Your profile, uploaded videos, and associated account records are scheduled for immediate permanent deletion.
+Email Deletion Request (If you cannot access the app): Send an email to kailashupadhyay254@gmail.com from your registered Google Account email (or mentioning your @handle). We verify and permanently erase your account data within 48 business hours.
+
+ऐप के अंदर से तुरंत हटाएं: ऐप में Profile → Settings → Delete Account (खाता हटाएं) पर जाकर पुष्टि करें। आपका खाता और डेटा स्थायी रूप से हट जाएगा।
+ईमेल से अनुरोध करें: यदि आप लॉगिन नहीं कर पा रहे हैं, तो अपने पंजीकृत Google ईमेल से (या अपना @handle लिखकर) kailashupadhyay254@gmail.com पर ईमेल भेजें। 48 कार्य घंटों के भीतर आपका डेटा पूरी तरह हटा दिया जाएगा।
+10. Terms of Service & Community Guidelines / सेवा शर्तें व नियम
+
+Original & Lawful Content: Upload only content you own or have rights to share.
+Zero Hate or Abuse: Hate speech, harassment, nudity, or violent content is strictly banned and removed immediately.
+Moderation & Reporting: Users can report posts or block abusive accounts anytime directly inside the app.
+
+प्रामाणिक सामग्री: केवल स्वरचित या अधिकार प्राप्त वीडियो/रील्स ही अपलोड करें।
+समुदाय सुरक्षा: हिंसा, नफरत, उत्पीड़न या अश्लील सामग्री पर तत्काल प्रतिबंध लगाया जाता है।
+11. Grievance Officer & Contact / संपर्क व शिकायत अधिकारी
+
+🏛️ Data Fiduciary & Grievance Officer (डेटा संरक्षण अधिकारी)
+Developer / Officer Name: Kailash Upadhyay (कैलाश उपाध्याय)
+Application Name: BharatStream (भारत स्ट्रीम)
+Android Package ID: com.aistudio.bharatstream.cdqgoc
+Official Email: kailashupadhyay254@gmail.com
+Jurisdiction / Location: Bikaner, Rajasthan, India (बीकानेर, राजस्थान, भारत)
+© 2026 BharatStream (भारत स्ट्रीम). All rights reserved. Developed by Kailash Upadhyay.
